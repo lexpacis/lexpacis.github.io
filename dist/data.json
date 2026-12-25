@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T07:47:14+00:00",
+  "generated_at": "2026-12-25T17:17:06+00:00",
   "site": {
     "name": "法域前沿",
     "english_name": "Lexpacis",
@@ -484,9 +484,9 @@
       "published_at": "2026-12-24T08:00:03+00:00",
       "date_precision": "instant",
       "discovered_at": "2026-12-24T17:18:26+00:00",
-      "updated_at": "2026-12-24T17:18:26+00:00",
-      "evidence_basis": "RSS 标题",
-      "source_revision": "40fa12545d0a2cac084f54e9b163e32119cb0712a87a86f8567453c5e349ffcb",
+      "updated_at": "2026-12-25T17:15:09+00:00",
+      "evidence_basis": "原文正文核对",
+      "source_revision": "136cae0c1cd892d0834ec4a65ec83152a16f4509d2192bd61bad017de5e44937",
       "topics": [],
       "authors": [
         "Maria Gkanoglou"
@@ -497,7 +497,7 @@
         {
           "source_id": "ejiltalk",
           "url": "https://www.ejiltalk.org/lesson-learnt-some-preliminary-thoughts-on-the-legality-of-the-proposed-rwanda-return-partnership/",
-          "seen_at": "2026-12-24T17:18:26+00:00"
+          "seen_at": "2026-12-25T17:15:09+00:00"
         }
       ],
       "title_zh": "",
@@ -687,7 +687,7 @@
         {
           "source_id": "ejiltalk",
           "url": "https://www.ejiltalk.org/the-strasbourg-courts-relevance-for-the-special-tribunal-for-the-crime-of-aggression-against-ukraine/",
-          "seen_at": "2026-12-24T17:18:26+00:00"
+          "seen_at": "2026-12-25T17:15:09+00:00"
         }
       ],
       "title_zh": "",
@@ -813,7 +813,7 @@
         {
           "source_id": "opiniojuris",
           "url": "https://opiniojuris.org/2026/12/23/after-burdov-banca-sistema-and-the-future-of-the-right-to-enforcement-in-an-age-of-fiscal-scarcity/",
-          "seen_at": "2026-12-25T07:41:43+00:00"
+          "seen_at": "2026-12-25T17:15:19+00:00"
         }
       ],
       "title_zh": "",
@@ -1359,16 +1359,16 @@
     {
       "id": "4da1f36a7d19ede11d8d",
       "source_id": "ejiltalk",
-      "title": "When geopolitics trumps human rights: instrumentalization and the making of the European Court of States’ Rights",
+      "title": "When geopolitics trumps human rights: instrumentalization and the making of the European Court of States’ Rights Internalizing the Chișinău Declaration Instrumentalization and exceptionalism Relativizing non-refoulement Neutralizing the prohibition of collective expulsion Legal uncertainty and judicial cacophony What next: looking at Geneva instead of Brussels and Strasbourg",
       "url": "https://www.ejiltalk.org/when-geopolitics-trumps-human-rights-instrumentalization-and-the-making-of-the-european-court-of-states-rights/",
       "doi": "",
       "module": "commentary",
       "published_at": "2026-12-22T14:30:35+00:00",
       "date_precision": "instant",
       "discovered_at": "2026-12-22T17:34:50+00:00",
-      "updated_at": "2026-12-24T07:28:20+00:00",
-      "evidence_basis": "RSS 标题",
-      "source_revision": "b134ff0d66f426c5a74bdcebc234e2abf2a3d831b47fbc2dcd4376119529c1c5",
+      "updated_at": "2026-12-25T17:15:09+00:00",
+      "evidence_basis": "原文正文核对",
+      "source_revision": "2e4a4596c98c0bfbb8e0bb3eeecacbd621c69702d35528bec25ca5685544f8b0",
       "topics": [
         "rights"
       ],
@@ -1381,7 +1381,7 @@
         {
           "source_id": "ejiltalk",
           "url": "https://www.ejiltalk.org/when-geopolitics-trumps-human-rights-instrumentalization-and-the-making-of-the-european-court-of-states-rights/",
-          "seen_at": "2026-12-24T17:18:26+00:00"
+          "seen_at": "2026-12-25T17:15:09+00:00"
         }
       ],
       "title_zh": "",
@@ -1414,7 +1414,7 @@
         {
           "source_id": "opiniojuris",
           "url": "https://opiniojuris.org/2026/12/22/repatriating-women-but-not-men-discrimination-in-europes-response-to-alleged-isis-affiliates-abroad/",
-          "seen_at": "2026-12-25T07:41:43+00:00"
+          "seen_at": "2026-12-25T17:15:19+00:00"
         }
       ],
       "title_zh": "",
@@ -1502,9 +1502,9 @@
       "published_at": "2026-12-22T11:00:00+00:00",
       "date_precision": "instant",
       "discovered_at": "2026-12-22T17:35:03+00:00",
-      "updated_at": "2026-12-23T07:17:29+00:00",
+      "updated_at": "2026-12-25T17:15:19+00:00",
       "evidence_basis": "原文正文核对",
-      "source_revision": "30a808741f4b05958d7887fd74aa072abf4134534eebb2b6df2590fa1be47460",
+      "source_revision": "ae0b7e0ef7f7b054774a80da1cd4b5a91cee3f495607e82a76e63f3e760f16d7",
       "topics": [],
       "authors": [
         "Nora Salem"
@@ -1515,7 +1515,7 @@
         {
           "source_id": "opiniojuris",
           "url": "https://opiniojuris.org/2026/12/22/the-makkah-alliances-first-test-collective-self-defense-against-the-houthis/",
-          "seen_at": "2026-12-25T07:41:43+00:00"
+          "seen_at": "2026-12-25T17:15:19+00:00"
         }
       ],
       "title_zh": "",
@@ -1550,7 +1550,7 @@
         {
           "source_id": "opiniojuris",
           "url": "https://opiniojuris.org/2026/12/22/who-pays-for-the-climate-wrong/",
-          "seen_at": "2026-12-25T07:41:43+00:00"
+          "seen_at": "2026-12-25T17:15:19+00:00"
         }
       ],
       "title_zh": "",
@@ -1583,7 +1583,7 @@
         {
           "source_id": "wto",
           "url": "https://www.wto.org/english/news_e/news26_e/tech_22dec26_591_e.htm",
-          "seen_at": "2026-12-25T07:42:35+00:00"
+          "seen_at": "2026-12-25T17:16:43+00:00"
         }
       ],
       "title_zh": "",
@@ -1616,7 +1616,7 @@
         {
           "source_id": "wto",
           "url": "https://www.wto.org/english/news_e/news26_e/jssdr_22dec26_592_e.htm",
-          "seen_at": "2026-12-25T07:42:35+00:00"
+          "seen_at": "2026-12-25T17:16:43+00:00"
         }
       ],
       "title_zh": "",
@@ -1932,7 +1932,7 @@
         {
           "source_id": "ejiltalk",
           "url": "https://www.ejiltalk.org/the-icjs-the-gambia-v-myanmar-ruling-erred-in-not-finding-direct-and-public-incitement-to-genocide/",
-          "seen_at": "2026-12-24T17:18:26+00:00"
+          "seen_at": "2026-12-25T17:15:09+00:00"
         }
       ],
       "title_zh": "",
@@ -1998,7 +1998,7 @@
         {
           "source_id": "ejiltalk",
           "url": "https://www.ejiltalk.org/the-uns-project-to-renew-the-international-tax-system-has-reached-the-impasse-we-all-knew-was-coming/",
-          "seen_at": "2026-12-24T17:18:26+00:00"
+          "seen_at": "2026-12-25T17:15:09+00:00"
         }
       ],
       "title_zh": "",
@@ -2093,7 +2093,7 @@
         {
           "source_id": "wto",
           "url": "https://www.wto.org/english/news_e/news26_e/serv_21dec26_590_e.htm",
-          "seen_at": "2026-12-25T07:42:35+00:00"
+          "seen_at": "2026-12-25T17:16:43+00:00"
         }
       ],
       "title_zh": "",
@@ -2577,7 +2577,7 @@
         {
           "source_id": "ejiltalk",
           "url": "https://www.ejiltalk.org/announcements-cfp-conceptualising-the-freedom-to-think-cfp-confronting-unilateralism-and-minilateralism-in-a-planetary-age-cfs-esil-annual-conference-cfel-swail-iii-cfs-canadian-yearbook-of-inter/",
-          "seen_at": "2026-12-24T17:18:26+00:00"
+          "seen_at": "2026-12-25T17:15:09+00:00"
         }
       ],
       "title_zh": "",
@@ -2641,7 +2641,7 @@
         {
           "source_id": "ejiltalk",
           "url": "https://www.ejiltalk.org/in-response-to-russian-cyber-attacks-the-uk-needs-to-revisit-its-position-on-sovereignty-in-cyberspace/",
-          "seen_at": "2026-12-24T17:18:26+00:00"
+          "seen_at": "2026-12-25T17:15:09+00:00"
         }
       ],
       "title_zh": "",
@@ -2800,7 +2800,7 @@
         {
           "source_id": "ejiltalk",
           "url": "https://www.ejiltalk.org/the-gambia-v-myanmar-the-icjs-finding-on-discriminatory-nationality-law/",
-          "seen_at": "2026-12-24T17:18:26+00:00"
+          "seen_at": "2026-12-25T17:15:09+00:00"
         }
       ],
       "title_zh": "",
@@ -2932,7 +2932,7 @@
         {
           "source_id": "ejiltalk",
           "url": "https://www.ejiltalk.org/why-every-international-lawyer-should-read-the-human-rights-committees-latest-general-comment-no-38-on-freedom-of-association/",
-          "seen_at": "2026-12-24T17:18:26+00:00"
+          "seen_at": "2026-12-25T17:15:09+00:00"
         }
       ],
       "title_zh": "",
@@ -2965,7 +2965,7 @@
         {
           "source_id": "wto",
           "url": "https://www.wto.org/english/news_e/news26_e/stdf_18dec26_589_e.htm",
-          "seen_at": "2026-12-25T07:42:35+00:00"
+          "seen_at": "2026-12-25T17:16:43+00:00"
         }
       ],
       "title_zh": "",
@@ -2996,7 +2996,7 @@
         {
           "source_id": "voelkerrechtsblog",
           "url": "https://voelkerrechtsblog.org/calls-for-papers/women-in-international-law-vol-6-trans-women-and-international-law/",
-          "seen_at": "2026-12-25T07:42:03+00:00"
+          "seen_at": "2026-12-25T17:16:36+00:00"
         }
       ],
       "title_zh": "",
@@ -3178,7 +3178,7 @@
         {
           "source_id": "asil-insights",
           "url": "https://asil.org/insights/volume-30-issue-12/",
-          "seen_at": "2026-12-24T07:34:08+00:00"
+          "seen_at": "2026-12-25T17:17:06+00:00"
         }
       ],
       "title_zh": "",
@@ -3455,41 +3455,6 @@
       "screened_policy": "1675d03254d83f9b3dee645e0cd908631e67638764a1ee92bf8824ba7be1d51d"
     },
     {
-      "id": "af775e03304c68cfb57f",
-      "source_id": "opiniojuris",
-      "title": "Enforcement, jus cogens and the Veto: The Future of the ICJ’s Gambia v. Myanmar Judgement",
-      "url": "https://opiniojuris.org/2026/12/17/enforcement-jus-cogens-and-the-veto-the-future-of-the-icjs-gambia-v-myanmar-judgement/",
-      "doi": "",
-      "module": "commentary",
-      "published_at": "2026-12-17T13:00:00+00:00",
-      "date_precision": "instant",
-      "discovered_at": "2026-12-24T07:28:32+00:00",
-      "updated_at": "2026-12-24T07:28:32+00:00",
-      "evidence_basis": "RSS 标题",
-      "source_revision": "5b06097d14c1c6e52af89621dfa426091c7ac0c4461868fbe23997deef142c63",
-      "topics": [
-        "disputes"
-      ],
-      "authors": [
-        "Carlo Carvajal Aguilar"
-      ],
-      "bibliography": {},
-      "material_type": "学术平台文章",
-      "provenance": [
-        {
-          "source_id": "opiniojuris",
-          "url": "https://opiniojuris.org/2026/12/17/enforcement-jus-cogens-and-the-veto-the-future-of-the-icjs-gambia-v-myanmar-judgement/",
-          "seen_at": "2026-12-25T07:41:43+00:00"
-        }
-      ],
-      "title_zh": "",
-      "summary_zh": "",
-      "ai": null,
-      "event": null,
-      "deadline": null,
-      "screened_policy": "1675d03254d83f9b3dee645e0cd908631e67638764a1ee92bf8824ba7be1d51d"
-    },
-    {
       "id": "078e868a9965a32c1447",
       "source_id": "icc-news",
       "title": "ICC Office of the Prosecutor: Arrest warrants mark a first step towards ending impunity in Venezuela",
@@ -3549,7 +3514,7 @@
         {
           "source_id": "opiniojuris",
           "url": "https://opiniojuris.org/2026/12/17/starlinks-services-disruption-in-the-ukraine-war-direct-responsibility-or-complicity-of-the-state/",
-          "seen_at": "2026-12-25T07:41:43+00:00"
+          "seen_at": "2026-12-25T17:15:19+00:00"
         }
       ],
       "title_zh": "",
@@ -3619,7 +3584,7 @@
         {
           "source_id": "opiniojuris",
           "url": "https://opiniojuris.org/2026/12/17/accountability-without-arrest-the-shrinking-worlds-of-benjamin-netanyahu-and-vladimir-putin/",
-          "seen_at": "2026-12-25T07:41:43+00:00"
+          "seen_at": "2026-12-25T17:15:19+00:00"
         }
       ],
       "title_zh": "",
@@ -4057,7 +4022,7 @@
         {
           "source_id": "voelkerrechtsblog",
           "url": "https://voelkerrechtsblog.org/calls-for-papers/swail-iii-second-worlding-international-law-opportunities-risks-and-the-way-forward/",
-          "seen_at": "2026-12-25T07:42:03+00:00"
+          "seen_at": "2026-12-25T17:16:36+00:00"
         }
       ],
       "title_zh": "",
@@ -4311,7 +4276,7 @@
         {
           "source_id": "opiniojuris",
           "url": "https://opiniojuris.org/2026/12/16/engineering-torture-israels-blockade-of-reconstruction-and-extreme-weather/",
-          "seen_at": "2026-12-25T07:41:43+00:00"
+          "seen_at": "2026-12-25T17:15:19+00:00"
         }
       ],
       "title_zh": "",
@@ -4408,7 +4373,7 @@
         {
           "source_id": "opiniojuris",
           "url": "https://opiniojuris.org/2026/12/16/symposium-on-propaganda-for-war-a-view-from-ukraine-how-propaganda-turns-children-into-soldiers/",
-          "seen_at": "2026-12-25T07:41:43+00:00"
+          "seen_at": "2026-12-25T17:15:19+00:00"
         }
       ],
       "title_zh": "",
@@ -4539,7 +4504,7 @@
         {
           "source_id": "opiniojuris",
           "url": "https://opiniojuris.org/2026/12/16/symposium-on-propaganda-for-war-caging-minds-militarised-indoctrination-as-a-legal-wrong/",
-          "seen_at": "2026-12-25T07:41:43+00:00"
+          "seen_at": "2026-12-25T17:15:19+00:00"
         }
       ],
       "title_zh": "",
@@ -4572,7 +4537,7 @@
         {
           "source_id": "opiniojuris",
           "url": "https://opiniojuris.org/2026/12/16/symposium-on-propaganda-for-war-beyond-the-talking-heads-building-evidence-of-propaganda-related-crimes-as-a-coordinated-system/",
-          "seen_at": "2026-12-25T07:41:43+00:00"
+          "seen_at": "2026-12-25T17:15:19+00:00"
         }
       ],
       "title_zh": "",
@@ -4673,7 +4638,7 @@
         {
           "source_id": "wto",
           "url": "https://www.wto.org/english/news_e/news26_e/fish_16dec26_588_e.htm",
-          "seen_at": "2026-12-25T07:42:35+00:00"
+          "seen_at": "2026-12-25T17:16:43+00:00"
         }
       ],
       "title_zh": "",
@@ -4706,7 +4671,7 @@
         {
           "source_id": "wto",
           "url": "https://www.wto.org/english/tratop_e/tpr_e/tpr_usa_16dec26_e.htm",
-          "seen_at": "2026-12-25T07:42:35+00:00"
+          "seen_at": "2026-12-25T17:16:43+00:00"
         }
       ],
       "title_zh": "",
@@ -5252,7 +5217,7 @@
         {
           "source_id": "opiniojuris",
           "url": "https://opiniojuris.org/2026/12/15/symposium-on-propaganda-for-war-propaganda-for-war-and-universal-jurisdiction/",
-          "seen_at": "2026-12-25T07:41:43+00:00"
+          "seen_at": "2026-12-25T17:15:19+00:00"
         }
       ],
       "title_zh": "",
@@ -5285,7 +5250,7 @@
         {
           "source_id": "opiniojuris",
           "url": "https://opiniojuris.org/2026/12/15/symposium-on-propaganda-for-war-the-temporal-scope-of-the-prohibition-of-propaganda-for-war/",
-          "seen_at": "2026-12-25T07:41:43+00:00"
+          "seen_at": "2026-12-25T17:15:19+00:00"
         }
       ],
       "title_zh": "",
@@ -5317,6 +5282,39 @@
           "source_id": "un-news-global",
           "url": "https://news.un.org/en/story/2026/12/1169003",
           "seen_at": "2026-12-21T19:52:45+00:00"
+        }
+      ],
+      "title_zh": "",
+      "summary_zh": "",
+      "ai": null,
+      "event": null,
+      "deadline": null,
+      "screened_policy": "1675d03254d83f9b3dee645e0cd908631e67638764a1ee92bf8824ba7be1d51d"
+    },
+    {
+      "id": "33d47ea76139dbba50d1",
+      "source_id": "opiniojuris",
+      "title": "Symposium on Propaganda for War: Reflections on War Propaganda and Free Expression Standards",
+      "url": "https://opiniojuris.org/2026/12/15/symposium-on-propaganda-for-war-reflections-on-war-propaganda-and-free-expression-standards/",
+      "doi": "",
+      "module": "commentary",
+      "published_at": "2026-12-15T09:00:00+00:00",
+      "date_precision": "instant",
+      "discovered_at": "2026-12-25T17:15:19+00:00",
+      "updated_at": "2026-12-25T17:15:19+00:00",
+      "evidence_basis": "RSS 标题",
+      "source_revision": "aec679cc9871c55b4253925e9a549995125f25ce8fcea03402feff36940ad388",
+      "topics": [],
+      "authors": [
+        "Evelyn Mary Aswad"
+      ],
+      "bibliography": {},
+      "material_type": "学术平台文章",
+      "provenance": [
+        {
+          "source_id": "opiniojuris",
+          "url": "https://opiniojuris.org/2026/12/15/symposium-on-propaganda-for-war-reflections-on-war-propaganda-and-free-expression-standards/",
+          "seen_at": "2026-12-25T17:15:19+00:00"
         }
       ],
       "title_zh": "",
@@ -6122,7 +6120,7 @@
         {
           "source_id": "wto",
           "url": "https://www.wto.org/english/news_e/news26_e/pres_14dec26_585_e.htm",
-          "seen_at": "2026-12-25T07:42:35+00:00"
+          "seen_at": "2026-12-25T17:16:43+00:00"
         }
       ],
       "title_zh": "",
@@ -7077,7 +7075,7 @@
         {
           "source_id": "wto",
           "url": "https://www.wto.org/english/news_e/news26_e/wtoi_11dec26_584_e.htm",
-          "seen_at": "2026-12-25T07:42:35+00:00"
+          "seen_at": "2026-12-25T17:16:43+00:00"
         }
       ],
       "title_zh": "",
@@ -7110,7 +7108,7 @@
         {
           "source_id": "wto",
           "url": "https://www.wto.org/english/news_e/news26_e/gc_11dec26_586_e.htm",
-          "seen_at": "2026-12-25T07:42:35+00:00"
+          "seen_at": "2026-12-25T17:16:43+00:00"
         }
       ],
       "title_zh": "",
@@ -7141,7 +7139,7 @@
         {
           "source_id": "voelkerrechtsblog",
           "url": "https://voelkerrechtsblog.org/calls-for-papers/vi-ajv-forschungskolloquiums/",
-          "seen_at": "2026-12-25T07:42:03+00:00"
+          "seen_at": "2026-12-25T17:16:36+00:00"
         }
       ],
       "title_zh": "",
@@ -7347,7 +7345,7 @@
         {
           "source_id": "voelkerrechtsblog",
           "url": "https://voelkerrechtsblog.org/events/online-discussion-genocide-against-the-rohingya-context-reasoning-and-consequences-of-the-icj-judgment/",
-          "seen_at": "2026-12-25T07:42:03+00:00"
+          "seen_at": "2026-12-25T17:16:36+00:00"
         }
       ],
       "title_zh": "",
@@ -10821,7 +10819,7 @@
         {
           "source_id": "un-geneva-press",
           "url": "https://www.ungeneva.org/en/news-media/press-release/2026/12/secretary-general-remarks-high-level-conference-humanity-war",
-          "seen_at": "2026-12-25T07:41:23+00:00"
+          "seen_at": "2026-12-25T17:14:56+00:00"
         }
       ],
       "title_zh": "",
@@ -11866,7 +11864,7 @@
         {
           "source_id": "voelkerrechtsblog",
           "url": "https://voelkerrechtsblog.org/calls-for-papers/interdisziplinares-monatskolloquium-des-international-centre-for-war-crimes-trials-icwc/",
-          "seen_at": "2026-12-25T07:42:03+00:00"
+          "seen_at": "2026-12-25T17:16:36+00:00"
         }
       ],
       "title_zh": "",
@@ -12089,7 +12087,7 @@
         {
           "source_id": "un-geneva-press",
           "url": "https://www.ungeneva.org/en/news-media/press-release/2026/12/human-rights-council-hold-special-session-rights-rohingya-muslims",
-          "seen_at": "2026-12-25T07:41:23+00:00"
+          "seen_at": "2026-12-25T17:14:56+00:00"
         }
       ],
       "title_zh": "",
@@ -12122,7 +12120,7 @@
         {
           "source_id": "un-geneva-press",
           "url": "https://www.ungeneva.org/en/news-media/press-release/2026/12/final-session-working-group-strengthening-biological-weapons",
-          "seen_at": "2026-12-25T07:41:23+00:00"
+          "seen_at": "2026-12-25T17:14:56+00:00"
         }
       ],
       "title_zh": "",
@@ -12157,7 +12155,7 @@
         {
           "source_id": "un-geneva-meetings",
           "url": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/12/le-comite-contre-la-torture-acheve-les-travaux-de-sa-85e-session",
-          "seen_at": "2026-12-25T07:41:31+00:00"
+          "seen_at": "2026-12-25T17:15:02+00:00"
         }
       ],
       "title_zh": "",
@@ -15097,6 +15095,37 @@
       "screened_policy": "1675d03254d83f9b3dee645e0cd908631e67638764a1ee92bf8824ba7be1d51d"
     },
     {
+      "id": "80e9531cb193c37f5f66",
+      "source_id": "voelkerrechtsblog",
+      "title": "Artificial Intelligence and the Law: Global Perspectives – RLD Vol. 14 2027",
+      "url": "https://voelkerrechtsblog.org/calls-for-papers/artificial-intelligence-and-the-law-global-perspectives-rld-vol-14-2027/",
+      "doi": "",
+      "module": "commentary",
+      "published_at": "2026-11-30T16:27:13+00:00",
+      "date_precision": "instant",
+      "discovered_at": "2026-12-25T17:16:36+00:00",
+      "updated_at": "2026-12-25T17:16:36+00:00",
+      "evidence_basis": "RSS 标题",
+      "source_revision": "691b51e99bee6bd7a69dcab162cd636cb61d843988bf676f47188db0179dc863",
+      "topics": [],
+      "authors": [],
+      "bibliography": {},
+      "material_type": "学术平台文章",
+      "provenance": [
+        {
+          "source_id": "voelkerrechtsblog",
+          "url": "https://voelkerrechtsblog.org/calls-for-papers/artificial-intelligence-and-the-law-global-perspectives-rld-vol-14-2027/",
+          "seen_at": "2026-12-25T17:16:36+00:00"
+        }
+      ],
+      "title_zh": "",
+      "summary_zh": "",
+      "ai": null,
+      "event": null,
+      "deadline": null,
+      "screened_policy": "1675d03254d83f9b3dee645e0cd908631e67638764a1ee92bf8824ba7be1d51d"
+    },
+    {
       "id": "a4a0f510cb2be4994d39",
       "source_id": "opiniojuris",
       "title": "A Last-Minute Preventive Self-Referral: Could Colombia’s Outgoing Government Stop the Dismantling of its Transitional Justice System?",
@@ -16158,7 +16187,7 @@
         {
           "source_id": "voelkerrechtsblog",
           "url": "https://voelkerrechtsblog.org/calls-for-papers/european-yearbook-of-international-economic-law-2027-eyiel/",
-          "seen_at": "2026-12-25T07:42:03+00:00"
+          "seen_at": "2026-12-25T17:16:36+00:00"
         }
       ],
       "title_zh": "",
@@ -16189,7 +16218,7 @@
         {
           "source_id": "voelkerrechtsblog",
           "url": "https://voelkerrechtsblog.org/calls-for-papers/gnlu-student-law-review-volume-viii/",
-          "seen_at": "2026-12-25T07:42:03+00:00"
+          "seen_at": "2026-12-25T17:16:36+00:00"
         }
       ],
       "title_zh": "",
@@ -16220,7 +16249,7 @@
         {
           "source_id": "voelkerrechtsblog",
           "url": "https://voelkerrechtsblog.org/calls-for-papers/menschenrechtsmagazin-mrm-open-access-zeitschrift/",
-          "seen_at": "2026-12-25T07:42:03+00:00"
+          "seen_at": "2026-12-25T17:16:36+00:00"
         }
       ],
       "title_zh": "",
@@ -16251,7 +16280,7 @@
         {
           "source_id": "voelkerrechtsblog",
           "url": "https://voelkerrechtsblog.org/jobs/fellowships-at-the-centre-for-advanced-studies-reflexive-globalisation-and-the-law-reflex/",
-          "seen_at": "2026-12-25T07:42:03+00:00"
+          "seen_at": "2026-12-25T17:16:36+00:00"
         }
       ],
       "title_zh": "",
@@ -16282,7 +16311,7 @@
         {
           "source_id": "voelkerrechtsblog",
           "url": "https://voelkerrechtsblog.org/symposium/the-impact-of-neutrality-on-research-and-knowledge-production-in-legal-scholarship/",
-          "seen_at": "2026-12-25T07:42:03+00:00"
+          "seen_at": "2026-12-25T17:16:36+00:00"
         }
       ],
       "title_zh": "",
@@ -16317,7 +16346,7 @@
         {
           "source_id": "un-geneva-meetings",
           "url": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/11/committee-against-torture-adopts-reports-follow-concluding",
-          "seen_at": "2026-12-25T07:41:31+00:00"
+          "seen_at": "2026-12-25T17:15:02+00:00"
         }
       ],
       "title_zh": "",
@@ -16352,7 +16381,7 @@
         {
           "source_id": "un-geneva-meetings",
           "url": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/11/united-nations-office-geneva-holds-special-meeting-commemorate",
-          "seen_at": "2026-12-25T07:41:31+00:00"
+          "seen_at": "2026-12-25T17:15:02+00:00"
         }
       ],
       "title_zh": "",
@@ -16514,7 +16543,7 @@
         {
           "source_id": "voelkerrechtsblog",
           "url": "https://voelkerrechtsblog.org/jobs/wissenschaftlicher-mitarbeiterin-am-lehrstuhl-fur-offentliches-recht-und-volkerrecht-an-der-universitat-des-saarlandes-50/",
-          "seen_at": "2026-12-25T07:42:03+00:00"
+          "seen_at": "2026-12-25T17:16:36+00:00"
         }
       ],
       "title_zh": "",
@@ -17305,7 +17334,7 @@
         {
           "source_id": "voelkerrechtsblog",
           "url": "https://voelkerrechtsblog.org/jobs/wissenschaftlicher-mitarbeiterin-w-m-d-in-der-arbeitsgruppe-offentliches-recht-volkerrecht-europarecht-und-rechtstheorie-50/",
-          "seen_at": "2026-12-25T07:42:03+00:00"
+          "seen_at": "2026-12-25T17:16:36+00:00"
         }
       ],
       "title_zh": "",
@@ -17981,7 +18010,7 @@
         {
           "source_id": "un-geneva-press",
           "url": "https://www.ungeneva.org/en/news-media/press-release/2026/11/international-day-solidarity-palestinian-people-be-commemorated",
-          "seen_at": "2026-12-25T07:41:23+00:00"
+          "seen_at": "2026-12-25T17:14:56+00:00"
         }
       ],
       "title_zh": "",
@@ -18016,7 +18045,7 @@
         {
           "source_id": "un-geneva-meetings",
           "url": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/11/experts-committee-against-torture-praise-angola-training",
-          "seen_at": "2026-12-25T07:41:31+00:00"
+          "seen_at": "2026-12-25T17:15:02+00:00"
         }
       ],
       "title_zh": "",
@@ -19136,7 +19165,7 @@
         {
           "source_id": "un-geneva-meetings",
           "url": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/11/examen-du-belize-au-comite-contre-la-torture-les-experts-du",
-          "seen_at": "2026-12-25T07:41:31+00:00"
+          "seen_at": "2026-12-25T17:15:02+00:00"
         }
       ],
       "title_zh": "",
@@ -21023,7 +21052,7 @@
         {
           "source_id": "voelkerrechtsblog",
           "url": "https://voelkerrechtsblog.org/symposium/special-tribunal-for-ukraine/",
-          "seen_at": "2026-12-25T07:42:03+00:00"
+          "seen_at": "2026-12-25T17:16:36+00:00"
         }
       ],
       "title_zh": "",
@@ -23554,7 +23583,7 @@
         {
           "source_id": "un-geneva-meetings",
           "url": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/11/examen-de-la-norvege-au-comite-contre-la-torture-les-experts-du",
-          "seen_at": "2026-12-25T07:41:31+00:00"
+          "seen_at": "2026-12-25T17:15:02+00:00"
         }
       ],
       "title_zh": "",
@@ -24089,7 +24118,7 @@
         {
           "source_id": "un-geneva-meetings",
           "url": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/11/examen-de-la-republique-de-moldova-au-comite-contre-la-torture",
-          "seen_at": "2026-12-25T07:41:31+00:00"
+          "seen_at": "2026-12-25T17:15:02+00:00"
         }
       ],
       "title_zh": "",
@@ -25554,7 +25583,7 @@
         {
           "source_id": "un-geneva-meetings",
           "url": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/11/le-comite-contre-la-torture-ouvre-les-travaux-de-sa-85e-session",
-          "seen_at": "2026-12-25T07:41:31+00:00"
+          "seen_at": "2026-12-25T17:15:02+00:00"
         }
       ],
       "title_zh": "",
@@ -26355,7 +26384,7 @@
         {
           "source_id": "un-geneva-meetings",
           "url": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/11/le-comite-des-droits-economiques-sociaux-et-culturels-acheve-sa",
-          "seen_at": "2026-12-25T07:41:31+00:00"
+          "seen_at": "2026-12-25T17:15:02+00:00"
         }
       ],
       "title_zh": "",
@@ -27162,7 +27191,7 @@
         {
           "source_id": "un-geneva-press",
           "url": "https://www.ungeneva.org/en/news-media/press-release/2026/11/seventh-review-conference-high-contracting-parties-convention",
-          "seen_at": "2026-12-25T07:41:23+00:00"
+          "seen_at": "2026-12-25T17:14:56+00:00"
         }
       ],
       "title_zh": "",
@@ -27412,7 +27441,7 @@
         {
           "source_id": "voelkerrechtsblog",
           "url": "https://voelkerrechtsblog.org/symposium/state-responsibility-in-crisis/",
-          "seen_at": "2026-12-25T07:42:03+00:00"
+          "seen_at": "2026-12-25T17:16:36+00:00"
         }
       ],
       "title_zh": "",
@@ -29455,7 +29484,7 @@
         {
           "source_id": "voelkerrechtsblog",
           "url": "https://voelkerrechtsblog.org/symposium/reflections-on-digital-empires/",
-          "seen_at": "2026-12-25T07:42:03+00:00"
+          "seen_at": "2026-12-25T17:16:36+00:00"
         }
       ],
       "title_zh": "",
@@ -29488,7 +29517,7 @@
         {
           "source_id": "voelkerrechtsblog",
           "url": "https://voelkerrechtsblog.org/calls-for-papers/call-for-blogs-centre-for-research-in-environmental-law/",
-          "seen_at": "2026-12-25T07:42:03+00:00"
+          "seen_at": "2026-12-25T17:16:36+00:00"
         }
       ],
       "title_zh": "",
@@ -29519,7 +29548,7 @@
         {
           "source_id": "voelkerrechtsblog",
           "url": "https://voelkerrechtsblog.org/calls-for-papers/nluo-student-law-journal-volume-ix/",
-          "seen_at": "2026-12-25T07:42:03+00:00"
+          "seen_at": "2026-12-25T17:16:36+00:00"
         }
       ],
       "title_zh": "",
@@ -29550,7 +29579,7 @@
         {
           "source_id": "voelkerrechtsblog",
           "url": "https://voelkerrechtsblog.org/symposium/open-ended-symposium-on-genai-and-the-future-of-international-legal-scholarship/",
-          "seen_at": "2026-12-25T07:42:03+00:00"
+          "seen_at": "2026-12-25T17:16:36+00:00"
         }
       ],
       "title_zh": "",
@@ -29617,7 +29646,7 @@
         {
           "source_id": "un-geneva-press",
           "url": "https://www.ungeneva.org/en/news-media/press-release/2026/10/un-geneva-unveils-sustainable-new-uniforms-tour-guides-through",
-          "seen_at": "2026-12-25T07:41:23+00:00"
+          "seen_at": "2026-12-25T17:14:56+00:00"
         }
       ],
       "title_zh": "",
@@ -30284,7 +30313,7 @@
         {
           "source_id": "asil-insights",
           "url": "https://asil.org/insights/volume-30-issue-11/",
-          "seen_at": "2026-12-24T07:34:08+00:00"
+          "seen_at": "2026-12-25T17:17:06+00:00"
         }
       ],
       "title_zh": "",
@@ -30907,7 +30936,7 @@
         {
           "source_id": "asil-insights",
           "url": "https://asil.org/insights/volume-30-issue-10/",
-          "seen_at": "2026-12-24T07:34:08+00:00"
+          "seen_at": "2026-12-25T17:17:06+00:00"
         }
       ],
       "title_zh": "",
@@ -31125,7 +31154,7 @@
         {
           "source_id": "voelkerrechtsblog",
           "url": "https://voelkerrechtsblog.org/jobs/studienplatze-im-doktorandenprogramm-im-bereich-der-rechtswissenschaft/",
-          "seen_at": "2026-12-25T07:42:03+00:00"
+          "seen_at": "2026-12-25T17:16:36+00:00"
         }
       ],
       "title_zh": "",
@@ -31190,7 +31219,7 @@
         {
           "source_id": "voelkerrechtsblog",
           "url": "https://voelkerrechtsblog.org/calls-for-papers/call-for-papers-trends-in-intellectual-property-research-volume-4-issue-4-2026/",
-          "seen_at": "2026-12-25T07:42:03+00:00"
+          "seen_at": "2026-12-25T17:16:36+00:00"
         }
       ],
       "title_zh": "",
@@ -31224,7 +31253,7 @@
         {
           "source_id": "voelkerrechtsblog",
           "url": "https://voelkerrechtsblog.org/events/community-interests-in-international-law-theory-adjudication-and-human-rights/",
-          "seen_at": "2026-12-25T07:42:03+00:00"
+          "seen_at": "2026-12-25T17:16:36+00:00"
         }
       ],
       "title_zh": "",
@@ -32363,7 +32392,7 @@
         {
           "source_id": "un-geneva-press",
           "url": "https://www.ungeneva.org/en/news-media/press-release/2026/10/le-conseil-des-droits-de-lhomme-clos-les-travaux-de-sa-soixante",
-          "seen_at": "2026-12-25T07:41:23+00:00"
+          "seen_at": "2026-12-25T17:14:56+00:00"
         }
       ],
       "title_zh": "",
@@ -33087,7 +33116,7 @@
         {
           "source_id": "crossref-ajil",
           "url": "https://doi.org/10.1017/ajil.2026.10185",
-          "seen_at": "2026-12-24T07:30:16+00:00"
+          "seen_at": "2026-12-25T17:16:48+00:00"
         }
       ],
       "title_zh": "",
@@ -33133,7 +33162,7 @@
         {
           "source_id": "crossref-ajil",
           "url": "https://doi.org/10.1017/ajil.2026.10188",
-          "seen_at": "2026-12-24T07:30:16+00:00"
+          "seen_at": "2026-12-25T17:16:48+00:00"
         }
       ],
       "title_zh": "",
@@ -33182,7 +33211,7 @@
         {
           "source_id": "crossref-ajil",
           "url": "https://doi.org/10.1017/ajil.2026.10190",
-          "seen_at": "2026-12-24T07:30:16+00:00"
+          "seen_at": "2026-12-25T17:16:48+00:00"
         }
       ],
       "title_zh": "",
@@ -33229,7 +33258,7 @@
         {
           "source_id": "crossref-ajil",
           "url": "https://doi.org/10.1017/ajil.2026.10193",
-          "seen_at": "2026-12-24T07:30:16+00:00"
+          "seen_at": "2026-12-25T17:16:48+00:00"
         }
       ],
       "title_zh": "",
@@ -33278,7 +33307,7 @@
         {
           "source_id": "crossref-ajil",
           "url": "https://doi.org/10.1017/ajil.2026.10189",
-          "seen_at": "2026-12-24T07:30:16+00:00"
+          "seen_at": "2026-12-25T17:16:48+00:00"
         }
       ],
       "title_zh": "",
@@ -33324,7 +33353,7 @@
         {
           "source_id": "crossref-ajil",
           "url": "https://doi.org/10.1017/ajil.2026.10182",
-          "seen_at": "2026-12-24T07:30:16+00:00"
+          "seen_at": "2026-12-25T17:16:48+00:00"
         }
       ],
       "title_zh": "",
@@ -33370,7 +33399,7 @@
         {
           "source_id": "crossref-ajil",
           "url": "https://doi.org/10.1017/ajil.2026.10194",
-          "seen_at": "2026-12-24T07:30:16+00:00"
+          "seen_at": "2026-12-25T17:16:48+00:00"
         }
       ],
       "title_zh": "",
@@ -33416,7 +33445,7 @@
         {
           "source_id": "crossref-ajil",
           "url": "https://doi.org/10.1017/ajil.2026.10181",
-          "seen_at": "2026-12-24T07:30:16+00:00"
+          "seen_at": "2026-12-25T17:16:48+00:00"
         }
       ],
       "title_zh": "",
@@ -33462,7 +33491,7 @@
         {
           "source_id": "crossref-ajil",
           "url": "https://doi.org/10.1017/ajil.2026.10167",
-          "seen_at": "2026-12-24T07:30:16+00:00"
+          "seen_at": "2026-12-25T17:16:48+00:00"
         }
       ],
       "title_zh": "",
@@ -33508,7 +33537,7 @@
         {
           "source_id": "crossref-ajil",
           "url": "https://doi.org/10.1017/ajil.2026.10184",
-          "seen_at": "2026-12-24T07:30:16+00:00"
+          "seen_at": "2026-12-25T17:16:48+00:00"
         }
       ],
       "title_zh": "",
@@ -33558,7 +33587,7 @@
         {
           "source_id": "crossref-ajil",
           "url": "https://doi.org/10.1017/ajil.2026.10191",
-          "seen_at": "2026-12-24T07:30:16+00:00"
+          "seen_at": "2026-12-25T17:16:48+00:00"
         }
       ],
       "title_zh": "",
@@ -33604,7 +33633,7 @@
         {
           "source_id": "crossref-ajil",
           "url": "https://doi.org/10.1017/ajil.2026.10192",
-          "seen_at": "2026-12-24T07:30:16+00:00"
+          "seen_at": "2026-12-25T17:16:48+00:00"
         }
       ],
       "title_zh": "",
@@ -33652,7 +33681,7 @@
         {
           "source_id": "crossref-ajil",
           "url": "https://doi.org/10.1017/ajil.2026.10179",
-          "seen_at": "2026-12-24T07:30:16+00:00"
+          "seen_at": "2026-12-25T17:16:48+00:00"
         }
       ],
       "title_zh": "",
@@ -33698,7 +33727,7 @@
         {
           "source_id": "crossref-ajil",
           "url": "https://doi.org/10.1017/ajil.2026.10204",
-          "seen_at": "2026-12-24T07:30:16+00:00"
+          "seen_at": "2026-12-25T17:16:48+00:00"
         }
       ],
       "title_zh": "",
@@ -33747,7 +33776,7 @@
         {
           "source_id": "crossref-ajil",
           "url": "https://doi.org/10.1017/ajil.2026.10183",
-          "seen_at": "2026-12-24T07:30:16+00:00"
+          "seen_at": "2026-12-25T17:16:48+00:00"
         }
       ],
       "title_zh": "",
@@ -33794,7 +33823,7 @@
         {
           "source_id": "crossref-ajil",
           "url": "https://doi.org/10.1017/ajil.2026.10199",
-          "seen_at": "2026-12-24T07:30:16+00:00"
+          "seen_at": "2026-12-25T17:16:48+00:00"
         }
       ],
       "title_zh": "",
@@ -33825,7 +33854,7 @@
         {
           "source_id": "voelkerrechtsblog",
           "url": "https://voelkerrechtsblog.org/calls-for-papers/cnlu-law-journal-cnlulj/",
-          "seen_at": "2026-12-25T07:42:03+00:00"
+          "seen_at": "2026-12-25T17:16:36+00:00"
         }
       ],
       "title_zh": "",
@@ -34047,7 +34076,7 @@
         {
           "source_id": "asil-insights",
           "url": "https://asil.org/insights/volume-30-issue-9/",
-          "seen_at": "2026-12-24T07:34:08+00:00"
+          "seen_at": "2026-12-25T17:17:06+00:00"
         }
       ],
       "title_zh": "",
@@ -34600,7 +34629,7 @@
         {
           "source_id": "voelkerrechtsblog",
           "url": "https://voelkerrechtsblog.org/symposium/the-rooms-we-wanted/",
-          "seen_at": "2026-12-25T07:42:03+00:00"
+          "seen_at": "2026-12-25T17:16:36+00:00"
         }
       ],
       "title_zh": "",
@@ -34953,7 +34982,7 @@
         {
           "source_id": "voelkerrechtsblog",
           "url": "https://voelkerrechtsblog.org/symposium/teaching-international-law-vol-1/",
-          "seen_at": "2026-12-25T07:42:03+00:00"
+          "seen_at": "2026-12-25T17:16:36+00:00"
         }
       ],
       "title_zh": "",
@@ -35289,7 +35318,7 @@
         {
           "source_id": "asil-insights",
           "url": "https://asil.org/insights/volume-30-issue-8/",
-          "seen_at": "2026-12-24T07:34:08+00:00"
+          "seen_at": "2026-12-25T17:17:06+00:00"
         }
       ],
       "title_zh": "",
@@ -35509,7 +35538,7 @@
         {
           "source_id": "un-geneva-press",
           "url": "https://www.ungeneva.org/en/news-media/press-release/2026/09/human-rights-council-hold-its-sixty-third-regular-session-7",
-          "seen_at": "2026-12-25T07:41:23+00:00"
+          "seen_at": "2026-12-25T17:14:56+00:00"
         }
       ],
       "title_zh": "",
@@ -35954,7 +35983,7 @@
         {
           "source_id": "un-geneva-press",
           "url": "https://www.ungeneva.org/en/news-media/press-release/2026/08/renewed-call-united-nations-secretary-general-and-president",
-          "seen_at": "2026-12-25T07:41:23+00:00"
+          "seen_at": "2026-12-25T17:14:56+00:00"
         }
       ],
       "title_zh": "",
@@ -36959,7 +36988,7 @@
         {
           "source_id": "voelkerrechtsblog",
           "url": "https://voelkerrechtsblog.org/calls-for-papers/journal-of-international-law-of-peace-and-armed-conflict-jilpac/",
-          "seen_at": "2026-12-25T07:42:03+00:00"
+          "seen_at": "2026-12-25T17:16:36+00:00"
         }
       ],
       "title_zh": "",
@@ -37249,7 +37278,7 @@
         {
           "source_id": "asil-insights",
           "url": "https://asil.org/insights/volume-30-issue-7/",
-          "seen_at": "2026-12-24T07:34:08+00:00"
+          "seen_at": "2026-12-25T17:17:06+00:00"
         }
       ],
       "title_zh": "",
@@ -37931,7 +37960,7 @@
         {
           "source_id": "un-geneva-press",
           "url": "https://www.ungeneva.org/en/news-media/press-release/2026/07/human-rights-council-concludes-sixty-second-regular-session-after",
-          "seen_at": "2026-12-25T07:41:23+00:00"
+          "seen_at": "2026-12-25T17:14:56+00:00"
         }
       ],
       "title_zh": "",
@@ -38065,7 +38094,7 @@
         {
           "source_id": "voelkerrechtsblog",
           "url": "https://voelkerrechtsblog.org/symposium/arms-exports-unbound-the-german-federal-constitutional-courts-gaza-case-in-perspective/",
-          "seen_at": "2026-12-25T07:42:03+00:00"
+          "seen_at": "2026-12-25T17:16:36+00:00"
         }
       ],
       "title_zh": "",
@@ -38198,7 +38227,7 @@
         {
           "source_id": "crossref-ajil",
           "url": "https://doi.org/10.1017/ajil.2026.10169",
-          "seen_at": "2026-12-24T07:30:16+00:00"
+          "seen_at": "2026-12-25T17:16:48+00:00"
         }
       ],
       "title_zh": "",
@@ -38244,7 +38273,7 @@
         {
           "source_id": "crossref-ajil",
           "url": "https://doi.org/10.1017/ajil.2026.10171",
-          "seen_at": "2026-12-24T07:30:16+00:00"
+          "seen_at": "2026-12-25T17:16:48+00:00"
         }
       ],
       "title_zh": "",
@@ -39078,7 +39107,7 @@
         {
           "source_id": "voelkerrechtsblog",
           "url": "https://voelkerrechtsblog.org/symposium/international-criminal-law-in-turmoil-charting-new-paths-as-they-unfold/",
-          "seen_at": "2026-12-25T07:42:03+00:00"
+          "seen_at": "2026-12-25T17:16:36+00:00"
         }
       ],
       "title_zh": "",
@@ -40620,7 +40649,7 @@
         {
           "source_id": "asil-insights",
           "url": "https://asil.org/insights/volume-30-issue-6/",
-          "seen_at": "2026-12-24T07:34:08+00:00"
+          "seen_at": "2026-12-25T17:17:06+00:00"
         }
       ],
       "title_zh": "",
@@ -40847,7 +40876,7 @@
         {
           "source_id": "voelkerrechtsblog",
           "url": "https://voelkerrechtsblog.org/symposium/from-incarceration-to-erasure-palestinian-prisoners-in-the-architecture-of-genocide-apartheid-and-torture/",
-          "seen_at": "2026-12-25T07:42:03+00:00"
+          "seen_at": "2026-12-25T17:16:36+00:00"
         }
       ],
       "title_zh": "",
@@ -40951,7 +40980,7 @@
         {
           "source_id": "voelkerrechtsblog",
           "url": "https://voelkerrechtsblog.org/symposium/pathology-of-plenty-natural-resources-in-international-law/",
-          "seen_at": "2026-12-25T07:42:03+00:00"
+          "seen_at": "2026-12-25T17:16:36+00:00"
         }
       ],
       "title_zh": "",
@@ -41088,7 +41117,7 @@
         {
           "source_id": "asil-insights",
           "url": "https://asil.org/insights/volume-30-issue-5/",
-          "seen_at": "2026-12-24T07:34:08+00:00"
+          "seen_at": "2026-12-25T17:17:06+00:00"
         }
       ],
       "title_zh": "",
@@ -41477,6 +41506,39 @@
       "screened_policy": "1675d03254d83f9b3dee645e0cd908631e67638764a1ee92bf8824ba7be1d51d"
     },
     {
+      "id": "75d0e790856ec1f613dc",
+      "source_id": "asil-insights",
+      "title": "The WTO’s Reckoning with Clean Energy Incentives",
+      "url": "https://asil.org/insights/volume-30-issue-4/",
+      "doi": "",
+      "module": "commentary",
+      "published_at": "2026-03-23",
+      "date_precision": "day",
+      "discovered_at": "2026-12-25T17:17:06+00:00",
+      "updated_at": "2026-12-25T17:17:06+00:00",
+      "evidence_basis": "官方目录标题",
+      "source_revision": "4abfc24cd061716a1b6c0f5cc5b61f067db5906baeb9c7d333b600e74a2f875e",
+      "topics": [
+        "economic"
+      ],
+      "authors": [],
+      "bibliography": {},
+      "material_type": "学术平台文章",
+      "provenance": [
+        {
+          "source_id": "asil-insights",
+          "url": "https://asil.org/insights/volume-30-issue-4/",
+          "seen_at": "2026-12-25T17:17:06+00:00"
+        }
+      ],
+      "title_zh": "",
+      "summary_zh": "",
+      "ai": null,
+      "event": null,
+      "deadline": null,
+      "screened_policy": "1675d03254d83f9b3dee645e0cd908631e67638764a1ee92bf8824ba7be1d51d"
+    },
+    {
       "id": "13b3ecd032406d142717",
       "source_id": "icj",
       "title": "Sovereignty over the Sapodilla Cayes/Cayos Zapotillos (Belize v. Honduras) - The Court grants Guatemala permission to intervene in the proceedings as a non-party",
@@ -41532,7 +41594,7 @@
         {
           "source_id": "asil-insights",
           "url": "https://asil.org/insights/volume-30-issue-3/",
-          "seen_at": "2026-12-24T07:34:08+00:00"
+          "seen_at": "2026-12-25T17:17:06+00:00"
         }
       ],
       "title_zh": "",
@@ -41601,6 +41663,37 @@
           "source_id": "icj",
           "url": "https://www.icj-cij.org/sites/default/files/case-related/192/192-20260312-pre-01-00-en.pdf",
           "seen_at": "2026-12-25T07:42:39+00:00"
+        }
+      ],
+      "title_zh": "",
+      "summary_zh": "",
+      "ai": null,
+      "event": null,
+      "deadline": null,
+      "screened_policy": "1675d03254d83f9b3dee645e0cd908631e67638764a1ee92bf8824ba7be1d51d"
+    },
+    {
+      "id": "dd880cfea223eb17ac14",
+      "source_id": "asil-insights",
+      "title": "Examining the Post-COP30 Landscape: A Comparative Legal Analysis",
+      "url": "https://asil.org/insights/volume-30-issue-2/",
+      "doi": "",
+      "module": "commentary",
+      "published_at": "2026-03-10",
+      "date_precision": "day",
+      "discovered_at": "2026-12-25T17:17:06+00:00",
+      "updated_at": "2026-12-25T17:17:06+00:00",
+      "evidence_basis": "官方目录标题",
+      "source_revision": "33e04b7f2a6eda9484bac40a596f0aefda36416acce18c9ea547469c04769a48",
+      "topics": [],
+      "authors": [],
+      "bibliography": {},
+      "material_type": "学术平台文章",
+      "provenance": [
+        {
+          "source_id": "asil-insights",
+          "url": "https://asil.org/insights/volume-30-issue-2/",
+          "seen_at": "2026-12-25T17:17:06+00:00"
         }
       ],
       "title_zh": "",
@@ -42141,7 +42234,7 @@
         {
           "source_id": "asil-insights",
           "url": "https://asil.org/insights/volume-30-issue-1/",
-          "seen_at": "2026-12-24T07:34:08+00:00"
+          "seen_at": "2026-12-25T17:17:06+00:00"
         }
       ],
       "title_zh": "",
@@ -43097,39 +43190,6 @@
       "screened_policy": "1675d03254d83f9b3dee645e0cd908631e67638764a1ee92bf8824ba7be1d51d"
     },
     {
-      "id": "db2bcae09ecabb6495c2",
-      "source_id": "asil-insights",
-      "title": "The Security Council as Architect? Resolution 2803, the Board of Peace, and the Limits of Transition in Gaza",
-      "url": "https://asil.org/insights/volume-29-issue-16/",
-      "doi": "",
-      "module": "commentary",
-      "published_at": "2025-12-11",
-      "date_precision": "day",
-      "discovered_at": "2026-12-21T19:52:12+00:00",
-      "updated_at": "2026-12-21T19:52:12+00:00",
-      "evidence_basis": "官方目录标题",
-      "source_revision": "229a61ce8d42ac99f1933f306d446090c0e194fb1070a45e5f35e168594cc27a",
-      "topics": [
-        "institutions"
-      ],
-      "authors": [],
-      "bibliography": {},
-      "material_type": "学术平台文章",
-      "provenance": [
-        {
-          "source_id": "asil-insights",
-          "url": "https://asil.org/insights/volume-29-issue-16/",
-          "seen_at": "2026-12-24T07:34:08+00:00"
-        }
-      ],
-      "title_zh": "",
-      "summary_zh": "",
-      "ai": null,
-      "event": null,
-      "deadline": null,
-      "screened_policy": "1675d03254d83f9b3dee645e0cd908631e67638764a1ee92bf8824ba7be1d51d"
-    },
-    {
       "id": "8ac0e82d94948a7e52bc",
       "source_id": "crossref-amdi",
       "title": "Las interrogantes detrás de la designación del topónimo “Golfo de América” ¿Qué tiene un nombre?",
@@ -44056,41 +44116,7 @@
         {
           "source_id": "asil-insights",
           "url": "https://asil.org/insights/volume-29-issue-14/",
-          "seen_at": "2026-12-24T07:34:08+00:00"
-        }
-      ],
-      "title_zh": "",
-      "summary_zh": "",
-      "ai": null,
-      "event": null,
-      "deadline": null,
-      "screened_policy": "1675d03254d83f9b3dee645e0cd908631e67638764a1ee92bf8824ba7be1d51d"
-    },
-    {
-      "id": "4569d75c95beecf196f7",
-      "source_id": "asil-insights",
-      "title": "The ICJ’s Opinion on Climate Change: Pushing the Boundaries of International Law",
-      "url": "https://asil.org/insights/volume-29-issue-13/",
-      "doi": "",
-      "module": "commentary",
-      "published_at": "2025-10-02",
-      "date_precision": "day",
-      "discovered_at": "2026-12-23T07:22:33+00:00",
-      "updated_at": "2026-12-23T07:22:33+00:00",
-      "evidence_basis": "官方目录标题",
-      "source_revision": "d14cb27d63f8c609fcd03977427a03ca4640e0be90d6b006249e82d4cbf0fbbe",
-      "topics": [
-        "disputes",
-        "ocean-climate"
-      ],
-      "authors": [],
-      "bibliography": {},
-      "material_type": "学术平台文章",
-      "provenance": [
-        {
-          "source_id": "asil-insights",
-          "url": "https://asil.org/insights/volume-29-issue-13/",
-          "seen_at": "2026-12-24T07:34:08+00:00"
+          "seen_at": "2026-12-25T17:17:06+00:00"
         }
       ],
       "title_zh": "",
@@ -44233,7 +44259,7 @@
         {
           "source_id": "asil-insights",
           "url": "https://asil.org/insights/volume-29-issue-12/",
-          "seen_at": "2026-12-24T07:34:08+00:00"
+          "seen_at": "2026-12-25T17:17:06+00:00"
         }
       ],
       "title_zh": "",
@@ -44264,7 +44290,7 @@
         {
           "source_id": "asil-insights",
           "url": "https://asil.org/insights/volume-29-issue-11/",
-          "seen_at": "2026-12-24T07:34:08+00:00"
+          "seen_at": "2026-12-25T17:17:06+00:00"
         }
       ],
       "title_zh": "",
@@ -44295,7 +44321,7 @@
         {
           "source_id": "asil-insights",
           "url": "https://asil.org/insights/volume-29-issue-10/",
-          "seen_at": "2026-12-24T07:34:08+00:00"
+          "seen_at": "2026-12-25T17:17:06+00:00"
         }
       ],
       "title_zh": "",
@@ -44329,7 +44355,7 @@
         {
           "source_id": "asil-insights",
           "url": "https://asil.org/insights/volume-29-issue-9/",
-          "seen_at": "2026-12-24T07:34:08+00:00"
+          "seen_at": "2026-12-25T17:17:06+00:00"
         }
       ],
       "title_zh": "",
@@ -45030,7 +45056,7 @@
         {
           "source_id": "crossref-aybil",
           "url": "https://doi.org/10.1163/26660229-04101014",
-          "seen_at": "2026-12-24T07:31:50+00:00"
+          "seen_at": "2026-12-25T17:16:55+00:00"
         }
       ],
       "title_zh": "",
@@ -45076,7 +45102,7 @@
         {
           "source_id": "crossref-aybil",
           "url": "https://doi.org/10.1163/26660229-04101020",
-          "seen_at": "2026-12-24T07:31:50+00:00"
+          "seen_at": "2026-12-25T17:16:55+00:00"
         }
       ],
       "title_zh": "",
@@ -45124,7 +45150,7 @@
         {
           "source_id": "crossref-aybil",
           "url": "https://doi.org/10.1163/26660229-04101019",
-          "seen_at": "2026-12-24T07:31:50+00:00"
+          "seen_at": "2026-12-25T17:16:55+00:00"
         }
       ],
       "title_zh": "",
@@ -45170,7 +45196,7 @@
         {
           "source_id": "crossref-aybil",
           "url": "https://doi.org/10.1163/26660229-04101016",
-          "seen_at": "2026-12-24T07:31:50+00:00"
+          "seen_at": "2026-12-25T17:16:55+00:00"
         }
       ],
       "title_zh": "",
@@ -45218,7 +45244,7 @@
         {
           "source_id": "crossref-aybil",
           "url": "https://doi.org/10.1163/26660229-04101017",
-          "seen_at": "2026-12-24T07:31:50+00:00"
+          "seen_at": "2026-12-25T17:16:55+00:00"
         }
       ],
       "title_zh": "",
@@ -45264,7 +45290,7 @@
         {
           "source_id": "crossref-aybil",
           "url": "https://doi.org/10.1163/26660229-04101018",
-          "seen_at": "2026-12-24T07:31:50+00:00"
+          "seen_at": "2026-12-25T17:16:55+00:00"
         }
       ],
       "title_zh": "",
@@ -45313,7 +45339,7 @@
         {
           "source_id": "crossref-aybil",
           "url": "https://doi.org/10.1163/26660229-04101015",
-          "seen_at": "2026-12-24T07:31:50+00:00"
+          "seen_at": "2026-12-25T17:16:55+00:00"
         }
       ],
       "title_zh": "",
@@ -45359,7 +45385,7 @@
         {
           "source_id": "crossref-aybil",
           "url": "https://doi.org/10.1163/26660229-04101021",
-          "seen_at": "2026-12-24T07:31:50+00:00"
+          "seen_at": "2026-12-25T17:16:55+00:00"
         }
       ],
       "title_zh": "",
@@ -45405,7 +45431,7 @@
         {
           "source_id": "crossref-aybil",
           "url": "https://doi.org/10.1163/26660229-04101013",
-          "seen_at": "2026-12-24T07:31:50+00:00"
+          "seen_at": "2026-12-25T17:16:55+00:00"
         }
       ],
       "title_zh": "",
@@ -45451,7 +45477,7 @@
         {
           "source_id": "crossref-aybil",
           "url": "https://doi.org/10.1163/26660229-04101012",
-          "seen_at": "2026-12-24T07:31:50+00:00"
+          "seen_at": "2026-12-25T17:16:55+00:00"
         }
       ],
       "title_zh": "",
@@ -45535,7 +45561,7 @@
         {
           "source_id": "crossref-aybil",
           "url": "https://doi.org/10.1163/26660229-04101010",
-          "seen_at": "2026-12-24T07:31:50+00:00"
+          "seen_at": "2026-12-25T17:16:55+00:00"
         }
       ],
       "title_zh": "",
@@ -45592,7 +45618,7 @@
         {
           "source_id": "crossref-aybil",
           "url": "https://doi.org/10.1163/26660229-04101009",
-          "seen_at": "2026-12-24T07:31:50+00:00"
+          "seen_at": "2026-12-25T17:16:55+00:00"
         }
       ],
       "title_zh": "",
@@ -48807,7 +48833,7 @@
         {
           "source_id": "jsil-events",
           "url": "https://jsil.jp/archives/conference/2011",
-          "seen_at": "2026-12-24T07:33:30+00:00"
+          "seen_at": "2026-12-25T17:17:00+00:00"
         }
       ],
       "title_zh": "",
@@ -48880,7 +48906,7 @@
         {
           "source_id": "asil-events",
           "url": "https://asil.org/event/64c31821/",
-          "seen_at": "2026-12-24T07:29:21+00:00"
+          "seen_at": "2026-12-25T17:16:41+00:00"
         }
       ],
       "title_zh": "",
@@ -48926,7 +48952,7 @@
         {
           "source_id": "asil-events",
           "url": "https://asil.org/event/4ab52371/",
-          "seen_at": "2026-12-24T07:29:21+00:00"
+          "seen_at": "2026-12-25T17:16:41+00:00"
         }
       ],
       "title_zh": "",
@@ -49105,7 +49131,7 @@
         {
           "source_id": "asil-events",
           "url": "https://asil.org/event/2eb5657d/",
-          "seen_at": "2026-12-24T07:29:21+00:00"
+          "seen_at": "2026-12-25T17:16:41+00:00"
         }
       ],
       "title_zh": "",
@@ -49274,7 +49300,7 @@
         {
           "source_id": "asil-events",
           "url": "https://asil.org/event/a7f592ce/",
-          "seen_at": "2026-12-24T07:29:21+00:00"
+          "seen_at": "2026-12-25T17:16:41+00:00"
         }
       ],
       "title_zh": "",
@@ -50326,7 +50352,7 @@
         {
           "source_id": "jsil-events",
           "url": "https://jsil.jp/archives/conference/2021",
-          "seen_at": "2026-12-24T07:33:30+00:00"
+          "seen_at": "2026-12-25T17:17:00+00:00"
         }
       ],
       "title_zh": "",
@@ -50362,7 +50388,7 @@
         {
           "source_id": "jsil-events",
           "url": "https://jsil.jp/archives/conference/2020",
-          "seen_at": "2026-12-24T07:33:30+00:00"
+          "seen_at": "2026-12-25T17:17:00+00:00"
         }
       ],
       "title_zh": "",
@@ -50393,7 +50419,7 @@
         {
           "source_id": "jsil-events",
           "url": "https://jsil.jp/archives/conference/2024%e5%b9%b4%e5%ba%a6%e7%a0%94%e7%a9%b6%e5%a4%a7%e4%bc%9a",
-          "seen_at": "2026-12-24T07:33:30+00:00"
+          "seen_at": "2026-12-25T17:17:00+00:00"
         }
       ],
       "title_zh": "",
@@ -50433,7 +50459,7 @@
         {
           "source_id": "jsil-events",
           "url": "https://jsil.jp/archives/conference/2019",
-          "seen_at": "2026-12-24T07:33:30+00:00"
+          "seen_at": "2026-12-25T17:17:00+00:00"
         }
       ],
       "title_zh": "",
@@ -50468,7 +50494,7 @@
         {
           "source_id": "jsil-events",
           "url": "https://jsil.jp/archives/conference/2018",
-          "seen_at": "2026-12-24T07:33:30+00:00"
+          "seen_at": "2026-12-25T17:17:00+00:00"
         }
       ],
       "title_zh": "",
@@ -50499,7 +50525,7 @@
         {
           "source_id": "jsil-events",
           "url": "https://jsil.jp/archives/conference/2017",
-          "seen_at": "2026-12-24T07:33:30+00:00"
+          "seen_at": "2026-12-25T17:17:00+00:00"
         }
       ],
       "title_zh": "",
@@ -50530,7 +50556,7 @@
         {
           "source_id": "jsil-events",
           "url": "https://jsil.jp/archives/conference/2016",
-          "seen_at": "2026-12-24T07:33:30+00:00"
+          "seen_at": "2026-12-25T17:17:00+00:00"
         }
       ],
       "title_zh": "",
@@ -50561,7 +50587,7 @@
         {
           "source_id": "jsil-events",
           "url": "https://jsil.jp/archives/conference/2015",
-          "seen_at": "2026-12-24T07:33:30+00:00"
+          "seen_at": "2026-12-25T17:17:00+00:00"
         }
       ],
       "title_zh": "",
@@ -50592,7 +50618,7 @@
         {
           "source_id": "jsil-events",
           "url": "https://jsil.jp/archives/conference/2014",
-          "seen_at": "2026-12-24T07:33:30+00:00"
+          "seen_at": "2026-12-25T17:17:00+00:00"
         }
       ],
       "title_zh": "",
@@ -50623,7 +50649,7 @@
         {
           "source_id": "jsil-events",
           "url": "https://jsil.jp/archives/conference/2013",
-          "seen_at": "2026-12-24T07:33:30+00:00"
+          "seen_at": "2026-12-25T17:17:00+00:00"
         }
       ],
       "title_zh": "",
@@ -50654,7 +50680,7 @@
         {
           "source_id": "jsil-events",
           "url": "https://jsil.jp/archives/conference/2012%e5%b9%b4%e5%ba%a6%e6%98%a5%e5%ad%a3%e7%a0%94%e7%a9%b6%e5%a4%a7%e4%bc%9a",
-          "seen_at": "2026-12-24T07:33:30+00:00"
+          "seen_at": "2026-12-25T17:17:00+00:00"
         }
       ],
       "title_zh": "",
@@ -50685,7 +50711,7 @@
         {
           "source_id": "jsil-events",
           "url": "https://jsil.jp/archives/conference/2010",
-          "seen_at": "2026-12-24T07:33:30+00:00"
+          "seen_at": "2026-12-25T17:17:00+00:00"
         }
       ],
       "title_zh": "",
@@ -50726,7 +50752,7 @@
         {
           "source_id": "jsil-events",
           "url": "https://jsil.jp/archives/conference/2023",
-          "seen_at": "2026-12-24T07:33:30+00:00"
+          "seen_at": "2026-12-25T17:17:00+00:00"
         }
       ],
       "title_zh": "",
@@ -50772,7 +50798,7 @@
         {
           "source_id": "jsil-events",
           "url": "https://jsil.jp/archives/conference/2022",
-          "seen_at": "2026-12-24T07:33:30+00:00"
+          "seen_at": "2026-12-25T17:17:00+00:00"
         }
       ],
       "title_zh": "",
@@ -51891,7 +51917,7 @@
         {
           "source_id": "jsil-events",
           "url": "https://jsil.jp/archives/conference/2026%e5%b9%b4%e5%ba%a6%e7%a0%94%e7%a9%b6%e5%a4%a7%e4%bc%9a",
-          "seen_at": "2026-12-24T07:33:30+00:00"
+          "seen_at": "2026-12-25T17:17:00+00:00"
         }
       ],
       "title_zh": "",
@@ -51937,7 +51963,7 @@
         {
           "source_id": "jsil-events",
           "url": "https://jsil.jp/archives/conference/2025",
-          "seen_at": "2026-12-24T07:33:30+00:00"
+          "seen_at": "2026-12-25T17:17:00+00:00"
         }
       ],
       "title_zh": "",
@@ -53110,12 +53136,12 @@
         "pending": 6,
         "directory_count": 10,
         "first_http_status": 0,
-        "cursor": "978fc871c86c0241dd01"
+        "cursor": "53e155f352b2451f8676"
       },
       "feed_url": "https://www.ungeneva.org/news-media/press-releases-list/rss.xml",
       "status": "ok",
-      "attempted_at": "2026-12-25T07:41:23+00:00",
-      "success_at": "2026-12-25T07:41:23+00:00",
+      "attempted_at": "2026-12-25T17:14:56+00:00",
+      "success_at": "2026-12-25T17:14:56+00:00",
       "error": null,
       "consecutive_failures": 0,
       "item_count": 13,
@@ -53147,12 +53173,12 @@
         "pending": 6,
         "directory_count": 10,
         "first_http_status": 0,
-        "cursor": "67b6d2b1bb09eea46181"
+        "cursor": "32d8dae2fcf95a324cab"
       },
       "feed_url": "https://www.ungeneva.org/news-media/meeting-summaries-list/rss.xml",
       "status": "ok",
-      "attempted_at": "2026-12-25T07:41:31+00:00",
-      "success_at": "2026-12-25T07:41:31+00:00",
+      "attempted_at": "2026-12-25T17:15:02+00:00",
+      "success_at": "2026-12-25T17:15:02+00:00",
       "error": null,
       "consecutive_failures": 0,
       "item_count": 15,
@@ -53171,17 +53197,29 @@
       "scope": "RSS 最新条目，订阅解析失败时读取同站官方首页，原文逐条核验",
       "language": "en",
       "review": {
-        "cursor": "9be53fa759e2d0a705a7",
-        "failure": "parse_failed"
+        "candidates": 10,
+        "checked": 6,
+        "verified": 6,
+        "china_hold": 1,
+        "origin_hold": 0,
+        "body_hold": 0,
+        "access_hold": 0,
+        "unsupported_hold": 0,
+        "pdf_hold": 0,
+        "title_fallback": 3,
+        "pending": 3,
+        "directory_count": 10,
+        "first_http_status": 0,
+        "cursor": "4da1f36a7d19ede11d8d"
       },
       "feed_url": "https://www.ejiltalk.org/feed/",
-      "status": "error",
-      "attempted_at": "2026-12-25T07:41:32+00:00",
-      "success_at": "2026-12-24T17:18:26+00:00",
-      "error": "信源暂未成功读取或解析。",
-      "consecutive_failures": 1,
+      "status": "ok",
+      "attempted_at": "2026-12-25T17:15:09+00:00",
+      "success_at": "2026-12-25T17:15:09+00:00",
+      "error": null,
+      "consecutive_failures": 0,
       "item_count": 52,
-      "next_attempt_at": "2026-12-25T07:56:32+00:00"
+      "next_attempt_at": null
     },
     {
       "id": "opiniojuris",
@@ -53209,12 +53247,12 @@
         "pending": 11,
         "directory_count": 15,
         "first_http_status": 0,
-        "cursor": "8db78aa3b55a532ccbcc"
+        "cursor": "af775e03304c68cfb57f"
       },
       "feed_url": "https://feeds2.feedburner.com/opiniojurisfeed",
       "status": "ok",
-      "attempted_at": "2026-12-25T07:41:43+00:00",
-      "success_at": "2026-12-25T07:41:43+00:00",
+      "attempted_at": "2026-12-25T17:15:19+00:00",
+      "success_at": "2026-12-25T17:15:19+00:00",
       "error": null,
       "consecutive_failures": 0,
       "item_count": 83,
@@ -53235,26 +53273,26 @@
       "review": {
         "candidates": 30,
         "checked": 8,
-        "verified": 7,
-        "china_hold": 1,
+        "verified": 0,
+        "china_hold": 0,
         "origin_hold": 0,
         "body_hold": 0,
-        "access_hold": 0,
+        "access_hold": 8,
         "unsupported_hold": 0,
         "pdf_hold": 0,
-        "title_fallback": 22,
+        "title_fallback": 30,
         "pending": 22,
         "directory_count": 99,
         "first_http_status": 0,
-        "cursor": "590c3b48ca610e95e125"
+        "cursor": "56d7b9f43b73a4946513"
       },
       "feed_url": "https://voelkerrechtsblog.org/feed/",
       "status": "ok",
-      "attempted_at": "2026-12-25T07:42:03+00:00",
-      "success_at": "2026-12-25T07:42:03+00:00",
+      "attempted_at": "2026-12-25T17:16:36+00:00",
+      "success_at": "2026-12-25T17:16:36+00:00",
       "error": null,
       "consecutive_failures": 0,
-      "item_count": 47,
+      "item_count": 48,
       "next_attempt_at": null
     },
     {
@@ -53343,16 +53381,28 @@
       "scope": "学会活动目录，核对学会活动原页的日期和内容",
       "language": "en",
       "review": {
-        "cursor": "a57c13027d20ea6341a1",
-        "failure": "http_403"
+        "candidates": 6,
+        "checked": 6,
+        "verified": 4,
+        "china_hold": 2,
+        "origin_hold": 0,
+        "body_hold": 0,
+        "access_hold": 0,
+        "unsupported_hold": 0,
+        "pdf_hold": 0,
+        "title_fallback": 0,
+        "pending": 0,
+        "directory_count": 6,
+        "first_http_status": 0,
+        "cursor": "a57c13027d20ea6341a1"
       },
-      "status": "error",
-      "attempted_at": "2026-12-25T07:42:21+00:00",
-      "success_at": "2026-12-24T07:29:21+00:00",
-      "error": "信源暂未成功读取或解析。",
-      "consecutive_failures": 1,
+      "status": "ok",
+      "attempted_at": "2026-12-25T17:16:41+00:00",
+      "success_at": "2026-12-25T17:16:41+00:00",
+      "error": null,
+      "consecutive_failures": 0,
       "item_count": 19,
-      "next_attempt_at": "2026-12-25T07:57:21+00:00"
+      "next_attempt_at": null
     },
     {
       "id": "mpil-events",
@@ -53371,12 +53421,12 @@
         "failure": "http_503"
       },
       "status": "error",
-      "attempted_at": "2026-12-25T07:42:22+00:00",
+      "attempted_at": "2026-12-25T17:16:42+00:00",
       "success_at": "2026-12-21T19:50:53+00:00",
       "error": "信源暂未成功读取或解析。",
-      "consecutive_failures": 5,
+      "consecutive_failures": 6,
       "item_count": 7,
-      "next_attempt_at": "2026-12-25T11:42:22+00:00"
+      "next_attempt_at": "2026-12-26T01:16:42+00:00"
     },
     {
       "id": "anzsil-events",
@@ -53546,12 +53596,12 @@
         "pending": 2,
         "directory_count": 10,
         "first_http_status": 0,
-        "cursor": "06e1ab63475fc5721c04"
+        "cursor": "9f5f9d4e63f988409ba6"
       },
       "feed_url": "https://www.wto.org/library/rss/latest_news_e.xml",
       "status": "ok",
-      "attempted_at": "2026-12-25T07:42:35+00:00",
-      "success_at": "2026-12-25T07:42:35+00:00",
+      "attempted_at": "2026-12-25T17:16:43+00:00",
+      "success_at": "2026-12-25T17:16:43+00:00",
       "error": null,
       "consecutive_failures": 0,
       "item_count": 38,
@@ -53696,16 +53746,13 @@
       "poll_hours": 24,
       "scope": "American Journal of International Law 的 Crossref 元数据；不抓付费全文",
       "language": "en",
-      "review": {
-        "failure": "network_error"
-      },
-      "status": "error",
-      "attempted_at": "2026-12-25T07:43:19+00:00",
-      "success_at": "2026-12-24T07:30:16+00:00",
-      "error": "信源暂未成功读取或解析。",
-      "consecutive_failures": 1,
+      "status": "ok",
+      "attempted_at": "2026-12-25T17:16:48+00:00",
+      "success_at": "2026-12-25T17:16:48+00:00",
+      "error": null,
+      "consecutive_failures": 0,
       "item_count": 18,
-      "next_attempt_at": "2026-12-25T07:58:19+00:00"
+      "next_attempt_at": null
     },
     {
       "id": "crossref-ljil",
@@ -53839,16 +53886,13 @@
       "poll_hours": 24,
       "scope": "Crossref 0084-7658 期刊文章书目。读取可用的摘要作为筛查依据，公开标题与原始出处",
       "language": "en",
-      "review": {
-        "failure": "network_error"
-      },
-      "status": "error",
-      "attempted_at": "2026-12-25T07:44:34+00:00",
-      "success_at": "2026-12-24T07:31:50+00:00",
-      "error": "信源暂未成功读取或解析。",
-      "consecutive_failures": 1,
+      "status": "ok",
+      "attempted_at": "2026-12-25T17:16:55+00:00",
+      "success_at": "2026-12-25T17:16:55+00:00",
+      "error": null,
+      "consecutive_failures": 0,
       "item_count": 12,
-      "next_attempt_at": "2026-12-25T07:59:34+00:00"
+      "next_attempt_at": null
     },
     {
       "id": "crossref-ajicl",
@@ -54106,16 +54150,28 @@
       "scope": "学会日文年会原页与研究大会档案",
       "language": "ja",
       "review": {
-        "cursor": "21086a6cdf15737e4fd7",
-        "failure": "network_error"
+        "candidates": 17,
+        "checked": 3,
+        "verified": 3,
+        "china_hold": 0,
+        "origin_hold": 0,
+        "body_hold": 0,
+        "access_hold": 0,
+        "unsupported_hold": 0,
+        "pdf_hold": 0,
+        "title_fallback": 14,
+        "pending": 14,
+        "directory_count": 17,
+        "first_http_status": 0,
+        "cursor": "ceef22762eb60ff17fd3"
       },
-      "status": "error",
-      "attempted_at": "2026-12-25T07:45:19+00:00",
-      "success_at": "2026-12-24T07:33:30+00:00",
-      "error": "信源暂未成功读取或解析。",
-      "consecutive_failures": 1,
+      "status": "ok",
+      "attempted_at": "2026-12-25T17:17:00+00:00",
+      "success_at": "2026-12-25T17:17:00+00:00",
+      "error": null,
+      "consecutive_failures": 0,
       "item_count": 17,
-      "next_attempt_at": "2026-12-25T08:00:19+00:00"
+      "next_attempt_at": null
     },
     {
       "id": "asiansil-events",
@@ -54273,16 +54329,28 @@
       "scope": "学会原发的国际法专题分析",
       "language": "en",
       "review": {
-        "cursor": "dd880cfea223eb17ac14",
-        "failure": "http_403"
+        "candidates": 20,
+        "checked": 6,
+        "verified": 4,
+        "china_hold": 3,
+        "origin_hold": 0,
+        "body_hold": 0,
+        "access_hold": 0,
+        "unsupported_hold": 0,
+        "pdf_hold": 0,
+        "title_fallback": 13,
+        "pending": 13,
+        "directory_count": 20,
+        "first_http_status": 0,
+        "cursor": "e4f8bcd865b57fee7f6c"
       },
-      "status": "error",
-      "attempted_at": "2026-12-25T07:45:42+00:00",
-      "success_at": "2026-12-24T07:34:08+00:00",
-      "error": "信源暂未成功读取或解析。",
-      "consecutive_failures": 1,
+      "status": "ok",
+      "attempted_at": "2026-12-25T17:17:06+00:00",
+      "success_at": "2026-12-25T17:17:06+00:00",
+      "error": null,
+      "consecutive_failures": 0,
       "item_count": 17,
-      "next_attempt_at": "2026-12-25T08:00:42+00:00"
+      "next_attempt_at": null
     },
     {
       "id": "afronomics-analysis",
@@ -56097,32 +56165,32 @@
         "topics": []
       }
     ],
-    "updated_at": "2026-12-25T07:47:14+00:00",
+    "updated_at": "2026-12-25T17:17:06+00:00",
     "coverage_note": "常设投稿目录与正式征稿分别展示。程序逐条核对已接通信源的正式公告，无法确认的日期不会填入截止日。"
   },
   "operations": {
     "last_run": {
       "id": 1,
-      "started_at": "2026-12-25T07:41:12+00:00",
-      "finished_at": "2026-12-25T07:46:59+00:00",
-      "successes": 42,
-      "failures": 9,
-      "added": 52,
-      "changed": 43
+      "started_at": "2026-12-25T17:14:51+00:00",
+      "finished_at": "2026-12-25T17:17:06+00:00",
+      "successes": 11,
+      "failures": 1,
+      "added": 21,
+      "changed": 6
     },
     "scheduler_enabled": true,
     "scheduled_run_verified": true,
     "last_effective_run": {
       "id": 1,
-      "started_at": "2026-12-25T07:41:12+00:00",
-      "finished_at": "2026-12-25T07:46:59+00:00",
-      "successes": 42,
-      "failures": 9,
-      "added": 52,
-      "changed": 43
+      "started_at": "2026-12-25T17:14:51+00:00",
+      "finished_at": "2026-12-25T17:17:06+00:00",
+      "successes": 11,
+      "failures": 1,
+      "added": 21,
+      "changed": 6
     },
-    "scheduler_note": "最近一次云端运行：2026-12-25T07:47:14+00:00；触发方式：schedule。信源成功时间单独显示。",
-    "total_archived": 1425,
-    "visible_in_export": 1425
+    "scheduler_note": "最近一次云端运行：2026-12-25T17:17:06+00:00；触发方式：schedule。信源成功时间单独显示。",
+    "total_archived": 1426,
+    "visible_in_export": 1426
   }
 }
